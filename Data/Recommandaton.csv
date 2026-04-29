@@ -1,0 +1,26 @@
+CustomerID,Age,Gender,AnnualIncome,SpendingScore,Recommendation
+1,19,Male,15000,39,Discounts / Budget Products
+2,21,Male,15000,81,Discounts / Budget Products
+3,20,Female,16000,6,Discounts / Budget Products
+4,23,Female,16000,77,Discounts / Budget Products
+5,31,Male,17000,40,Discounts / Budget Products
+6,22,Female,17000,76,Discounts / Budget Products
+7,35,Female,18000,6,Discounts / Budget Products
+8,23,Male,18000,94,Discounts / Budget Products
+9,64,Male,19000,3,Discounts / Budget Products
+10,30,Female,19000,72,Discounts / Budget Products
+11,67,Female,20000,14,Discounts / Budget Products
+12,35,Female,20000,99,Discounts / Budget Products
+13,58,Male,21000,15,Discounts / Budget Products
+14,24,Male,21000,77,Discounts / Budget Products
+15,37,Male,22000,13,Discounts / Budget Products
+16,22,Female,22000,79,Discounts / Budget Products
+17,50,Male,30000,50,Standard Products
+18,36,Female,35000,60,Standard Products
+19,29,Male,40000,65,Standard Products
+20,41,Female,45000,20,Standard Products
+21,28,Female,50000,80,Standard Products
+22,33,Male,55000,70,Standard Products
+23,39,Female,60000,30,Standard Products
+24,45,Male,65000,40,Standard Products
+25,52,Female,70000,60,Luxury Products / Premium Offers
